@@ -1,6 +1,27 @@
 # Release Notes
 
-## [Unreleased](https://github.com/laravel/cashier/compare/v15.6.2...15.x)
+## [Unreleased](https://github.com/laravel/cashier/compare/v15.7.1...15.x)
+
+## [v15.7.1](https://github.com/laravel/cashier/compare/v15.7.0...v15.7.1) - 2025-07-22
+
+* Prevent duplicate subscription create webhookController by [@ishannz](https://github.com/ishannz) in https://github.com/laravel/cashier-stripe/pull/1761
+
+## [v15.7.0](https://github.com/laravel/cashier/compare/v15.6.4...v15.7.0) - 2025-06-10
+
+* [15.x] feat: allowing dompdf 3.0 by [@mathiasgrimm](https://github.com/mathiasgrimm) in https://github.com/laravel/cashier-stripe/pull/1763
+
+## [v15.6.4](https://github.com/laravel/cashier/compare/v15.6.3...v15.6.4) - 2025-04-22
+
+* Update logo by [@iamdavidhill](https://github.com/iamdavidhill) in https://github.com/laravel/cashier-stripe/pull/1750
+* Remove full stop from command description by [@dwightwatson](https://github.com/dwightwatson) in https://github.com/laravel/cashier-stripe/pull/1754
+* Fix calculating tax rates by [@driesvints](https://github.com/driesvints) in https://github.com/laravel/cashier-stripe/pull/1755
+
+## [v15.6.3](https://github.com/laravel/cashier/compare/v15.6.2...v15.6.3) - 2025-04-01
+
+* Fix typo in upgrade guide by [@ash-jc-allen](https://github.com/ash-jc-allen) in https://github.com/laravel/cashier-stripe/pull/1737
+* [15.x] Highlight method name change by [@driesvints](https://github.com/driesvints) in https://github.com/laravel/cashier-stripe/pull/1740
+* Adds explicit nullable to avoid php 8.4 deprecation warnings by [@PNardman](https://github.com/PNardman) in https://github.com/laravel/cashier-stripe/pull/1742
+* Add `remote_enabled` option to enable external font downloads by [@jbrooksuk](https://github.com/jbrooksuk) in https://github.com/laravel/cashier-stripe/pull/1745
 
 ## [v15.6.2](https://github.com/laravel/cashier/compare/v15.6.1...v15.6.2) - 2025-01-28
 
